@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A bustling port with cargo ships and containers, representing global logistics.",
+      "imageUrl": "https://images.unsplash.com/photo-1634638022845-1ab614a94128?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsb2dpc3RpY3MlMjBwb3J0fGVufDB8fHx8MTc2NDAwMzQxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logistics port"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A diverse team of professionals in a modern office, collaborating on a project.",
+      "imageUrl": "https://images.unsplash.com/39/lIZrwvbeRuuzqOoWJUEn_Photoaday_CSD%20%281%20of%201%29-5.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVzaW5lc3MlMjBtZWV0aW5nfGVufDB8fHx8MTc2MzkyNjkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business meeting"
+    },
+    {
+      "id": "service-sourcing",
+      "description": "A close-up of a map with pins, symbolizing global sourcing network.",
+      "imageUrl": "https://images.unsplash.com/photo-1633421878925-ac220d8f6e4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2xvYmFsJTIwc291cmNpbmd8ZW58MHx8fHwxNzY0MDAzNDE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "global sourcing"
+    },
+    {
+      "id": "service-warehousing",
+      "description": "A modern, well-organized warehouse with racks of inventory.",
+      "imageUrl": "https://images.unsplash.com/photo-1721937718756-3bfec49f42a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3YXJlaG91c2UlMjBpbnZlbnRvcnl8ZW58MHx8fHwxNzYzOTgzNTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warehouse inventory"
+    },
+    {
+      "id": "service-import",
+      "description": "A large cargo ship being unloaded at a port.",
+      "imageUrl": "https://images.unsplash.com/photo-1670121180530-cfcba4438038?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJnbyUyMHNoaXB8ZW58MHx8fHwxNzYzOTQ5MzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cargo ship"
+    },
+    {
+      "id": "service-export",
+      "description": "A container truck driving on a highway towards the horizon.",
+      "imageUrl": "https://images.unsplash.com/photo-1635434473843-bac9feff5e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb250YWluZXIlMjB0cnVja3xlbnwwfHx8fDE3NjM5ODQwOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "container truck"
+    }
+  ]
 }
