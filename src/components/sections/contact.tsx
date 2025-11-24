@@ -64,7 +64,7 @@ export function ContactSection() {
             <CardHeader className="text-center">
               <CardTitle className="font-headline text-3xl md:text-4xl">Get in Touch</CardTitle>
               <CardDescription className="text-lg mt-2">
-                Have a question or a project in mind? Let's talk.
+                Have a demand to be fulfilled? Let's Connect !!
               </CardDescription>
             </CardHeader>
             <CardContent>
