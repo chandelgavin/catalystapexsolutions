@@ -20,7 +20,7 @@ export function Footer() {
               <Twitter className="h-5 w-5" />
               <span className="sr-only">Twitter</span>
             </Link>
-            <Link href="#" className="text-muted-foreground hover:text-primary">
+            <Link href="https://www.linkedin.com/in/chandelgavin/" className="text-muted-foreground hover:text-primary" target="_blank" rel="noopener noreferrer">
               <Linkedin className="h-5 w-5" />
               <span className="sr-only">LinkedIn</span>
             </Link>
